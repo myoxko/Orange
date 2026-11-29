@@ -1,0 +1,16 @@
+Orange Cosmos · v70 최종 HTML (2026-11-29)
+==========================================
+
+[열기]
+- index.html 을 더블클릭하면 돼요. 서버나 설치가 필요 없어요(Chrome · Edge 권장).
+- 글꼴과 가입 3단계의 3D 캐릭터는 인터넷에서 불러와요. 인터넷이 끊겨 있으면 일부가 기본 모양으로 보여요.
+
+[들어 있는 것]
+- index.html(메인), home.html, village.html, museum.html, messages.html, studio.html : 최종 웹사이트
+- assets/ media/ data/ popup/ : 이미지 · 영상 · 사람·작품 데이터 · 안내 팝업
+- haim-hero.js, haim-hero-models.js : 3D 행성 히어로와 3D 집 모델(서버 없이 열리도록 한 파일로 묶음)
+- 예전 시안(v1~v69)은 넣지 않았어요. 그래서 메인 아래쪽 시안 막대와 비교 버튼은 숨겨 두었어요.
+
+[알아 둘 점]
+- 로그인 · 내 밭 같은 저장값은 이 브라우저에만 저장돼요.
+- 원본은 깃허브 orange-web 저장소의 merge/main-with-site-foundation 브랜치예요. 이 폴더는 그 브랜치 커밋 ab8acea 기준으로 만든 복사본이에요.
